@@ -1,91 +1,117 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
-  accentColor: "#1d4ed8",
+  name: "PsychsTheory",
+  title: "International Youth Psychology Research Organization",
+  description:
+    "PsychsTheory is an international youth-led psychology research organization advancing accessible, evidence-based research in psychology and behavioral science.",
+
+  accentColor: "#5B8FB9",
+
   social: {
-    email: "your-email@example.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
-    twitter: "https://x.com/rfitzio",
-    github: "https://github.com/RyanFitzgerald",
+    email: "contact@psychstheory.org",
+    linkedin: "",
+    twitter: "",
+    github: "",
   },
+
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "PsychsTheory is an international youth-led psychology research organization dedicated to advancing accessible psychological research. We connect young researchers worldwide to explore meaningful questions in psychology, neuroscience, and behavioral science through collaborative research, scientific writing, and public education.",
+
+  skills: [
+    "Psychology Research",
+    "Behavioral Science",
+    "Neuroscience",
+    "Scientific Writing",
+    "Data Analysis",
+    "Science Communication",
+  ],
+
   projects: [
     {
-      name: "AI Dev Roundup Newsletter",
+      name: "Digital Media & Adolescent Mental Health",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
-      link: "https://aidevroundup.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "A research review examining how social media use impacts adolescent mental health, including relationships with anxiety, depression, and self-esteem.",
+      link: "#",
+      skills: [
+        "Psychology",
+        "Mental Health",
+        "Literature Review",
+      ],
     },
     {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
+      name: "Sleep Quality and Academic Performance",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "An investigation into the relationship between sleep patterns, cognitive performance, academic achievement, and student well-being.",
+      link: "#",
+      skills: [
+        "Behavioral Science",
+        "Research",
+        "Data Analysis",
+      ],
     },
     {
-      name: "ExtensionKit",
+      name: "Stress Management in Adolescents",
       description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Research exploring common stress factors among students and evidence-based strategies that improve resilience and psychological well-being.",
+      link: "#",
+      skills: [
+        "Mental Health",
+        "Psychology",
+        "Research",
+      ],
     },
   ],
+
   experience: [
     {
-      company: "Tech Company",
-      title: "Senior Software Engineer",
-      dateRange: "Jan 2022 - Present",
+      company: "PsychsTheory",
+      title: "Organization Leadership",
+      dateRange: "2026 - Present",
       bullets: [
-        "Led development of microservices architecture serving 1M+ users",
-        "Reduced API response times by 40% through optimization",
-        "Mentored team of 5 junior developers",
+        "Founded and developed an international youth-led psychology research organization.",
+        "Coordinate research initiatives involving students interested in psychology and behavioral science.",
+        "Manage organizational growth, communication, and research publication efforts.",
       ],
     },
     {
-      company: "Startup Inc",
-      title: "Full Stack Developer",
-      dateRange: "Jun 2020 - Dec 2021",
+      company: "PsychsTheory Research Division",
+      title: "Research Development",
+      dateRange: "2026 - Present",
       bullets: [
-        "Built and launched MVP product from scratch using React and Node.js",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
-        "Collaborated with product team to define technical requirements",
+        "Develop research topics and methodologies based on current psychological literature.",
+        "Support collaborative research projects across multiple disciplines.",
+        "Promote ethical and evidence-based research practices.",
       ],
     },
     {
-      company: "Digital Agency",
-      title: "Frontend Developer",
-      dateRange: "Aug 2018 - May 2020",
+      company: "PsychsTheory Outreach",
+      title: "Science Communication",
+      dateRange: "2026 - Present",
       bullets: [
-        "Developed responsive web applications for 20+ clients",
-        "Improved site performance scores by 35% on average",
-        "Introduced modern JavaScript frameworks to legacy codebases",
+        "Transform psychological research into accessible educational resources.",
+        "Increase public understanding of psychology through outreach initiatives.",
+        "Encourage student participation in scientific research.",
       ],
     },
   ],
+
   education: [
     {
-      school: "University Name",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
+      school: "Green River College",
+      degree: "Dual Enrollment Program",
+      dateRange: "2025 - Present",
       achievements: [
-        "Graduated Magna Cum Laude with 3.8 GPA",
-        "Dean's List all semesters",
-        "President of Computer Science Club",
+        "College coursework in computer science, mathematics, physics, and writing.",
+        "Combining STEM education with research and organizational leadership.",
       ],
     },
     {
-      school: "Online Platform",
-      degree: "Full Stack Development Certificate",
-      dateRange: "2019",
+      school: "Kentridge High School",
+      degree: "High School Program",
+      dateRange: "Expected Graduation: 2027",
       achievements: [
-        "Completed 500+ hours of coursework",
-        "Built 10+ portfolio projects",
-        "Specialized in React and Node.js",
+        "Founder of PsychsTheory.",
+        "Active in academic leadership and STEM activities.",
+        "Pursuing advanced coursework through dual enrollment.",
       ],
     },
   ],
