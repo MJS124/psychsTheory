@@ -1,17 +1,34 @@
 ---
 import { siteConfig } from "../config";
+
+// Edit team member details here or move them into src/config.ts later!
+const teamMembers = [
+  {
+    name: "Founder Name",
+    role: "Founder & Executive Director",
+    bio: "Brief description of background, research interests in psychology, and role within PsychsTheory.",
+  },
+  {
+    name: "Team Member Name",
+    role: "Research Director",
+    bio: "Brief description of background, research interests in psychology, and role within PsychsTheory.",
+  },
+  {
+    name: "Team Member Name",
+    role: "Outreach Lead",
+    bio: "Brief description of background, research interests in psychology, and role within PsychsTheory.",
+  },
+];
 ---
 
-<section id="about" class="p-8 sm:p-12 md:p-16 lg:p-24">
-  <div>
+<section id="about" class="p-8 sm:p-12 md:p-16 lg:p-24 space-y-20">
+  
+  <div class="max-w-7xl mx-auto">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
       <div class="lg:col-span-4">
-        <h2
-          class="text-3xl sm:text-4xl md:text-5xl xl:text-7xl font-bold text-gray-900"
-        >
+        <h2 class="text-3xl sm:text-4xl md:text-5xl xl:text-7xl font-bold text-gray-900">
           About Us
         </h2>
-
         <div
           class="w-[75px] h-[5px] mt-2 rounded-full"
           style={`background-color: ${siteConfig.accentColor}`}
@@ -44,4 +61,46 @@ import { siteConfig } from "../config";
       </div>
     </div>
   </div>
+
+  <div class="max-w-7xl mx-auto border-t border-gray-200"></div>
+
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+      <div class="lg:col-span-4">
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900">
+          Meet the Team
+        </h2>
+        <div
+          class="w-[75px] h-[5px] mt-2 rounded-full"
+          style={`background-color: ${siteConfig.accentColor}`}
+        >
+        </div>
+      </div>
+
+      <div class="lg:col-span-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          {
+            teamMembers.map((member) => (
+              <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300">
+                <div class="w-16 h-16 rounded-full bg-gray-100 flex items-center justify-center font-bold text-xl text-gray-500 mb-4">
+                  {member.name.charAt(0)}
+                </div>
+                <h3 class="text-xl font-bold text-gray-900">{member.name}</h3>
+                <p
+                  class="text-sm font-semibold mb-3"
+                  style={`color: ${siteConfig.accentColor}`}
+                >
+                  {member.role}
+                </p>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                  {member.bio}
+                </p>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+
 </section>
