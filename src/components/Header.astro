@@ -5,8 +5,10 @@ const hasProjects = siteConfig.projects && siteConfig.projects.length > 0;
 const hasExperience = siteConfig.experience && siteConfig.experience.length > 0;
 const hasEducation = siteConfig.education && siteConfig.education.length > 0;
 
-// Base path helper for GitHub Pages
-const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
+// Ensure baseUrl always ends with a slash without duplicating
+const baseUrl = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
 ---
 
 <header
@@ -17,7 +19,7 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
     <ul class="flex items-center gap-8 justify-center">
       <li>
         <a
-          href={`${baseUrl}/`}
+          href={baseUrl}
           class="text-gray-700 hover:text-black transition-colors font-medium"
         >
           Home
@@ -26,7 +28,7 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
 
       <li>
         <a
-          href={`${baseUrl}/about`}
+          href={`${baseUrl}about`}
           class="text-gray-700 hover:text-black transition-colors font-medium"
         >
           About Us
@@ -37,7 +39,7 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
         hasProjects && (
           <li>
             <a
-              href={`${baseUrl}/projects`}
+              href={`${baseUrl}projects`}
               class="text-gray-700 hover:text-black transition-colors font-medium"
             >
               Research
@@ -50,7 +52,7 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
         hasExperience && (
           <li>
             <a
-              href={`${baseUrl}/experience`}
+              href={`${baseUrl}experience`}
               class="text-gray-700 hover:text-black transition-colors font-medium"
             >
               Leadership
@@ -63,7 +65,7 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
         hasEducation && (
           <li>
             <a
-              href={`${baseUrl}/education`}
+              href={`${baseUrl}education`}
               class="text-gray-700 hover:text-black transition-colors font-medium"
             >
               Academic Background
