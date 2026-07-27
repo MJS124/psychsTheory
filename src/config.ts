@@ -96,18 +96,26 @@ export const siteConfig = {
 
   education: [
     {
-      school: "Green River College",
-      degree: "Dual Enrollment Program",
-      dateRange: "2025 - Present",
+      school: "Bellevue College",
+      degree: "Transfer Program",
+      dateRange: "Present",
       achievements: [
-        "College coursework in computer science, mathematics, physics, and writing.",
-        "Combining STEM education with research and organizational leadership.",
+        "Pursuing a degree at UW through a transfer program from Bellevue College.",
+      ],
+    },
+    {
+      school: "Bellevue College",
+      degree: "Dual Enrollment Program",
+      dateRange: "2024 - Present",
+      achievements: [
+        "College coursework in psychology, computer science, mathematics, physics, and writing.",
+        "Combining research education with organizational leadership.",
       ],
     },
     {
       school: "Kentridge High School",
       degree: "High School Program",
-      dateRange: "Expected Graduation: 2027",
+      dateRange: "Graduation Year: 2026",
       achievements: [
         "Founder of PsychsTheory.",
         "Active in academic leadership and STEM activities.",
